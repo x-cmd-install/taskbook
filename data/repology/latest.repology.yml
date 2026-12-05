@@ -68,6 +68,17 @@
     - contact@skoh.dev
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: taskbook
+  visiblename: taskbook
+  version: 0.3.0
+  origversion: null
+  status: outdated
+  summary: Tasks, boards & notes for the command-line habitat
+  maintainers:
+    - contact@skoh.dev
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: taskbook
   visiblename: taskbook
