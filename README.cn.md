@@ -23,16 +23,6 @@ x install taskbook
 | Yaml | 37 | 0 | 5 | 2 |
 | Markdown | 0 | 3,387 | 1,551 | 17 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **3.2 / 10**
-
-评分最低的几项:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (-1/10) — No tokens found
-- **Dangerous-Workflow** (-1/10) — no workflows found
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/klaussinani/taskbook>
@@ -56,12 +46,12 @@ x install taskbook
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-26 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-28 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-27 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-29 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-03 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## 改进这些数据
 
@@ -72,4 +62,4 @@ taskbook 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T07:14:04Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T06:47:00Z._
