@@ -23,6 +23,16 @@ Total: **1,280** lines of code across **31** files in the top 5 languages.
 | Yaml | 37 | 0 | 5 | 2 |
 | Markdown | 0 | 3,387 | 1,551 | 17 |
 
+## OpenSSF Scorecard
+
+Overall score: **3.2 / 10**
+
+Lowest-scoring checks:
+
+- **Dangerous-Workflow** (-1/10) — no workflows found
+- **Token-Permissions** (-1/10) — No tokens found
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+
 ## Source
 
 - **Upstream**: <https://github.com/klaussinani/taskbook>
@@ -36,7 +46,7 @@ Total: **1,280** lines of code across **31** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 9,351 · **Forks**: 394 · **Open issues**: 134 · **Contributors**: 29
+- **Stars**: 9,353 · **Forks**: 394 · **Open issues**: 134 · **Contributors**: 29
 
 ## Totals (cumulative)
 
@@ -46,12 +56,20 @@ Total: **1,280** lines of code across **31** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+## Distribution status
+
+Reported by **12** distros on [repology.org](https://repology.org/project/taskbook). **4** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.3.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -62,4 +80,4 @@ Install metadata for taskbook lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:22:42Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:25:54Z._
